@@ -1,0 +1,470 @@
+body{
+    background-color: rgba(0, 0, 0, 0.815);
+    color: #fff;
+}
+.h-nav{
+    width: 100%;
+    height: 60px;
+    background-color: hsl(0, 0%, 10%);
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0px 30px;
+    z-index: 1000;
+}
+.h-link{
+    display: flex;
+    gap: 30px;
+}
+.h-link a{
+ text-decoration: none;
+ color: #ffffffcc;
+ font-size: 18px;
+}
+.h-link a:hover{
+    color: #fff;
+}
+.h-link a.active{
+    color: #fff;
+}
+.h-icons{
+    display: flex;
+    gap: 15px;
+}
+.link-icon{
+    width: 35px;
+    height: 33px;
+    background-color:  rgba(128, 128, 128, 0.884);
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.4s ease;
+}
+.link-icon::before{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: all 0.5s ease
+}
+.link-icon:hover::before{
+    width: 100%;
+    height: 100%;
+}
+.link-icon:hover{
+    color: black;
+}
+.link-icon svg {
+    position: relative;
+    z-index: 2; 
+  }
+.h-btn{
+    width: 150px;
+    height: 35px;
+    border: 2px solid #f1bc33;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    position: relative;
+}
+.h-btn::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #f1bc33;
+  transition: 0.5s;
+}
+.h-btn:hover::before{
+    width: 100%;
+    height: 100%;
+}
+.h-btn span{
+    position: relative;
+    z-index: 1;
+}
+.home-parent{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(24, 24, 24, 0.904);
+    padding: 0px 90px;
+    padding-top: 120px;
+}
+.Summary{
+    width: 500px;
+}
+.div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.div svg{
+    font-size: 25px;
+    transition: 0.3s;
+}
+.div:hover svg{
+  margin-left: 10px;
+}
+.out-circl{
+    width: 300px;
+    height: 300px;
+    border: 35px solid #0ead69;
+    color: #0ead69;
+    border-radius: 50%;
+    position: relative;
+}
+.html,
+.css,
+.js,
+.react{
+    width: 40px;
+    height: 40px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.html{
+    top: 0;
+    left: -15px;
+}
+.css{
+    top: 0;
+    right: -15px;
+}
+.js{
+    top: 130px;
+    left: -60px;
+}
+.react{
+    top: 130px;
+    right: -60px;
+}
+.home-parent img{
+    position: absolute;
+    top: 90px;
+    right: 145px;
+}
+.home-animashin{
+    animation-name: circle;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes circle{
+    0%{
+        transform: rotate(0deg);
+    }
+    25%{
+        transform: rotate(30deg);
+    }
+    50%{
+        transform: rotate(0deg);
+    }
+    75%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+.typing {
+    font-size: 18px;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #fff;
+    animation: typing 4s steps(20) infinite alternate;
+}
+  
+@keyframes typing {
+    from {
+      width: 0;
+    }
+    to {
+      width: 230px; 
+    }
+}
+.skils-circle{
+    display: flex;
+    gap: 40px;
+}
+
+/*  */
+.slider-container {
+    position: relative;
+    width: 600px;
+    height: 200px;
+    margin: auto;
+    text-align: center;
+    overflow: visible;
+}
+  
+.slides {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    transition: all 0.5s ease;
+}
+  
+.circle-item {
+    width: 150px;
+    height: 150px;
+}
+  
+.arrow {
+    position: absolute;
+    top: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 20px;
+ }
+  
+.arrow.left {
+    left: -50px;
+}
+  
+.arrow.right {
+    right: -50px;
+}
+  
+.arrow:hover {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+#skils{
+  width: 800px;
+  height: 300px;
+  padding: 30px;
+  background-color: hsl(0, 0%, 30%);
+  border-radius: 16px;
+  margin:50px auto;
+}
+
+#project{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+.p-btn button{
+  width: 250px;
+  height: 40px;
+  border: 1px solid #f1bc33;
+  background-color: hsl(0, 0%, 30%);
+  color: #fff;
+  font-size: 18px;
+}
+.p-btn-radius1{
+    border-radius: 20px 0px 0px 20px ;
+}
+.p-btn-radius2{
+    border-radius: 0px 20px 20px 0px ;
+}
+.f-parent{
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 20px;
+    width: 80%;
+    margin:30px auto;
+}
+.f-box{
+    height: 250px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 12px;
+    background-image: url("./images/B-6.jpg");
+    background-size: cover;
+    position: relative;
+}
+.f-box .f-text{
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    z-index: 2;
+    opacity: 0;
+    transition: 0.5s;
+    color: #000;
+}
+.f-box:hover .f-text{
+    opacity: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+.f-text p{
+    width: 300px;
+}
+.f-box::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: #f1bb33be;
+  transition: 0.5s;
+  border-radius: 12px;
+}
+.f-box:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.f-box img{
+    width: 90%;
+    height: 90%;
+    padding: 10px;
+}
+.second{
+    background-image: url("./images/B-6.jpg");
+    background-size: cover;
+    margin-top: 15px;
+    height: 650px;
+}
+.s-parent{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+
+}
+.s-form{
+    width: 500px;
+    text-align: left;
+}
+.input-form{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.s-form input{
+    width: 240px;
+    height: 40px;
+    border-radius: 12px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    outline: none;
+    padding: 4px;
+    margin: 5px 0px;
+    font-size: 16px;
+}
+.masseg{
+    width:96%;
+    height: 200px;
+    border-radius: 12px;
+    margin-top: 6px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    outline: none;
+    padding: 10px;
+    font-size: 16px;
+}
+.s-form input:focus{
+    background-color: #fff;
+}
+.masseg:focus{
+    background-color: #fff;
+}
+.s-btn{
+    width: 120px;
+    height: 40px;
+    margin-top: 30px;
+    font-size: 16px;
+    border: 0;
+    position: relative;
+}
+.s-btn::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: #f1bc33;
+    transition: 0.5s;
+}
+.s-btn:hover::before{
+    width: 100%;
+}
+.s-btn:hover span{
+    position: relative;
+    z-index: 1;
+}
+.submit-box{
+    width: 1000px;
+    height: 150px;
+    background-color: #fff;
+    color: black;
+    border-radius: 12px;
+    margin: auto;
+    margin-top: -75px;
+    padding: 0px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.submit-box h2{
+    width: 400px;
+}
+.submit-btn{
+    border: 1px solid #000;
+    width: 500px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    padding: 0px 4px;
+}
+.submit-btn input{
+    border: 0;
+    outline: none;
+    font-size: 16px;
+}
+.submit-btn button{
+    width: 120px;
+    height: 45px;
+    border: 0;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #f1bc33;
+}
+.footer{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 80px;
+    width: 88%;
+    height: 60px;
+    background-color: rgba(24, 24, 24, 0.904);
+}
+.footer a{
+    text-decoration: none;
+}
+.footer h2 {
+    cursor: pointer;
+    color: #fff;
+}
+.sub-project{
+    width: 100%;
+    height: 650px;
+   
+}
